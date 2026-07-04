@@ -1,0 +1,501 @@
+OrderID,Date,CustomerID,Age,Gender,City,Region,Category,Product,Quantity,Discount,Sales,Profit,PaymentMethod,ShippingMode,Rating,Returned
+1001,2024-01-01,C1279,23,Female,Mumbai,West,Electronics,Laptop,3,5,174994.96,39775.35,UPI,Standard,1,No
+1002,2024-01-02,C1279,44,Male,Hyderabad,South,Electronics,Headphones,5,0,12653.11,2824.22,Net Banking,Same Day,3,Yes
+1003,2024-01-03,C1172,24,Male,Bengaluru,South,Office Supplies,Pen Pack,4,10,860.02,105.84,Net Banking,Standard,3,No
+1004,2024-01-04,C1040,53,Female,Chennai,South,Electronics,Laptop,4,20,192392.77,50880.01,Cash,Same Day,2,No
+1005,2024-01-05,C1051,42,Female,Delhi,North,Furniture,Bookshelf,2,10,17772.12,4461.93,Net Banking,Same Day,3,No
+1006,2024-01-06,C1036,56,Male,Pune,West,Furniture,Sofa,2,10,65542.94,14203.78,Card,Standard,4,No
+1007,2024-01-07,C1028,32,Male,Chennai,South,Furniture,Bookshelf,5,5,44328.45,11018.74,Cash,Express,3,No
+1008,2024-01-08,C1234,27,Female,Hyderabad,South,Electronics,Monitor,3,5,44079.0,7014.13,Card,Standard,5,No
+1009,2024-01-09,C1112,26,Female,Chennai,South,Office Supplies,Pen Pack,5,15,1147.04,183.39,UPI,Standard,1,No
+1010,2024-01-10,C1239,51,Female,Bengaluru,South,Furniture,Bookshelf,4,20,26285.92,4109.12,UPI,Same Day,1,No
+1011,2024-01-11,C1001,64,Female,Chennai,South,Furniture,Bookshelf,3,0,25884.9,2889.57,Card,Same Day,1,No
+1012,2024-01-12,C1271,18,Female,Hyderabad,South,Electronics,Tablet,3,5,63193.81,14896.38,Net Banking,Standard,1,No
+1013,2024-01-13,C1043,64,Female,Chennai,South,Furniture,Chair,1,5,7152.75,1926.88,UPI,Same Day,2,No
+1014,2024-01-14,C1108,52,Male,Jaipur,North,Electronics,Headphones,2,10,4524.91,910.95,Cash,Express,3,No
+1015,2024-01-15,C1283,32,Male,Jaipur,North,Electronics,Phone,2,5,52029.9,4381.27,UPI,Standard,1,No
+1016,2024-01-16,C1248,31,Male,Mumbai,West,Electronics,Laptop,3,0,195552.09,26535.53,Net Banking,Standard,4,No
+1017,2024-01-17,C1027,61,Male,Hyderabad,South,Electronics,Phone,1,15,24756.92,4016.08,UPI,Express,3,No
+1018,2024-01-18,C1142,47,Male,Hyderabad,South,Furniture,Chair,2,20,11084.89,1822.09,UPI,Express,5,No
+1019,2024-01-19,C1121,28,Female,Delhi,North,Furniture,Bookshelf,5,0,49220.97,13057.01,Net Banking,Express,2,No
+1020,2024-01-20,C1232,36,Female,Delhi,North,Electronics,Tablet,4,0,96541.44,12843.93,Net Banking,Standard,2,No
+1021,2024-01-21,C1025,55,Female,Hyderabad,South,Electronics,Laptop,5,20,237169.79,33849.1,Card,Standard,5,No
+1022,2024-01-22,C1061,54,Male,Bengaluru,South,Electronics,Phone,5,0,155256.38,19723.89,UPI,Same Day,1,No
+1023,2024-01-23,C1153,47,Female,Pune,West,Furniture,Desk,2,10,20471.12,3258.13,UPI,Standard,4,No
+1024,2024-01-24,C1178,22,Male,Mumbai,West,Electronics,Phone,5,5,142667.71,15192.87,Cash,Express,2,No
+1025,2024-01-25,C1053,26,Female,Chennai,South,Electronics,Monitor,5,0,77517.95,14799.76,UPI,Standard,5,No
+1026,2024-01-26,C1135,50,Female,Chennai,South,Furniture,Desk,5,5,59480.78,7180.49,Cash,Standard,1,No
+1027,2024-01-27,C1134,28,Female,Chennai,South,Electronics,Laptop,1,10,61672.09,12792.19,Net Banking,Same Day,1,No
+1028,2024-01-28,C1282,27,Female,Mumbai,West,Office Supplies,Pen Pack,2,20,362.88,55.83,Card,Standard,3,No
+1029,2024-01-29,C1286,44,Male,Delhi,North,Furniture,Sofa,2,5,68720.21,10358.59,Card,Standard,2,No
+1030,2024-01-30,C1127,35,Male,Delhi,North,Electronics,Tablet,3,15,59491.08,15040.11,UPI,Express,1,No
+1031,2024-01-31,C1116,32,Male,Hyderabad,South,Furniture,Chair,4,10,24218.16,5789.81,Card,Express,3,No
+1032,2024-02-01,C1274,39,Male,Mumbai,West,Furniture,Desk,3,20,28222.15,7795.8,UPI,Express,2,No
+1033,2024-02-02,C1160,45,Male,Chennai,South,Electronics,Laptop,1,20,51319.46,11583.27,Net Banking,Same Day,2,No
+1034,2024-02-03,C1100,41,Female,Delhi,North,Office Supplies,Pen Pack,4,0,1003.98,242.26,UPI,Same Day,3,No
+1035,2024-02-04,C1167,43,Female,Pune,West,Furniture,Bookshelf,1,10,8111.54,1730.83,Card,Standard,4,No
+1036,2024-02-05,C1155,36,Male,Bengaluru,South,Electronics,Monitor,5,10,66232.01,16342.42,Net Banking,Same Day,5,No
+1037,2024-02-06,C1086,60,Male,Jaipur,North,Office Supplies,Printer,4,5,34276.43,8183.4,Cash,Same Day,5,No
+1038,2024-02-07,C1023,33,Female,Mumbai,West,Furniture,Chair,3,5,21173.19,2317.85,UPI,Express,4,No
+1039,2024-02-08,C1002,24,Female,Hyderabad,South,Office Supplies,Pen Pack,4,15,832.94,91.22,Card,Standard,5,No
+1040,2024-02-09,C1271,53,Female,Delhi,North,Electronics,Headphones,2,0,4956.46,1190.96,Net Banking,Same Day,5,No
+1041,2024-02-10,C1141,51,Female,Jaipur,North,Electronics,Tablet,4,15,71197.51,9216.37,Card,Express,4,No
+1042,2024-02-11,C1070,27,Male,Chennai,South,Furniture,Chair,3,10,18218.5,3425.63,Net Banking,Same Day,2,No
+1043,2024-02-12,C1105,44,Female,Mumbai,West,Office Supplies,Notebook,4,10,435.68,71.08,UPI,Same Day,4,No
+1044,2024-02-13,C1214,52,Male,Delhi,North,Furniture,Sofa,3,15,95559.05,25866.5,Net Banking,Standard,3,No
+1045,2024-02-14,C1084,47,Male,Jaipur,North,Electronics,Laptop,4,10,241903.29,57966.91,UPI,Express,5,No
+1046,2024-02-15,C1133,42,Female,Delhi,North,Electronics,Phone,4,5,122364.21,14236.56,Card,Express,3,No
+1047,2024-02-16,C1276,21,Female,Kolkata,East,Furniture,Desk,4,10,46093.63,8023.12,Card,Same Day,1,Yes
+1048,2024-02-17,C1242,60,Male,Delhi,North,Furniture,Chair,2,0,14339.74,1831.31,Card,Express,3,No
+1049,2024-02-18,C1159,24,Male,Bengaluru,South,Electronics,Monitor,5,0,79166.88,8926.32,Cash,Same Day,4,No
+1050,2024-02-19,C1061,54,Male,Hyderabad,South,Electronics,Phone,5,5,131154.19,30755.16,Cash,Same Day,4,No
+1051,2024-02-20,C1054,45,Female,Mumbai,West,Electronics,Headphones,3,0,8024.36,1961.69,Net Banking,Same Day,2,No
+1052,2024-02-21,C1247,47,Female,Bengaluru,South,Office Supplies,Pen Pack,5,10,1151.08,303.8,Cash,Express,2,No
+1053,2024-02-22,C1172,19,Female,Chennai,South,Office Supplies,Printer,2,15,15513.74,3314.32,Cash,Standard,4,No
+1054,2024-02-23,C1141,53,Male,Pune,West,Furniture,Desk,3,10,34864.47,7678.44,Card,Standard,2,No
+1055,2024-02-24,C1008,23,Female,Jaipur,North,Electronics,Headphones,2,15,4374.02,779.29,Card,Express,2,No
+1056,2024-02-25,C1281,39,Female,Pune,West,Office Supplies,Printer,5,20,34875.05,9741.52,Net Banking,Express,3,No
+1057,2024-02-26,C1094,30,Male,Hyderabad,South,Electronics,Phone,2,10,49891.19,9338.27,Net Banking,Express,5,No
+1058,2024-02-27,C1007,63,Male,Chennai,South,Electronics,Phone,2,10,51056.82,5916.89,Cash,Standard,1,No
+1059,2024-02-28,C1145,48,Female,Chennai,South,Office Supplies,Pen Pack,2,15,391.22,32.26,Net Banking,Express,2,Yes
+1060,2024-02-29,C1027,27,Male,Chennai,South,Office Supplies,Printer,1,0,8821.27,836.4,Cash,Standard,2,No
+1061,2024-03-01,C1230,46,Female,Kolkata,East,Electronics,Monitor,5,20,56708.25,10463.49,Net Banking,Express,5,No
+1062,2024-03-02,C1041,28,Male,Delhi,North,Electronics,Monitor,1,5,14607.72,1941.79,Card,Same Day,1,No
+1063,2024-03-03,C1147,63,Female,Delhi,North,Office Supplies,Notebook,4,20,381.69,33.03,Net Banking,Standard,2,No
+1064,2024-03-04,C1136,27,Male,Hyderabad,South,Office Supplies,Notebook,1,20,90.72,9.96,UPI,Standard,3,No
+1065,2024-03-05,C1139,50,Female,Chennai,South,Office Supplies,Printer,1,15,7938.68,1746.09,Net Banking,Standard,5,Yes
+1066,2024-03-06,C1294,55,Male,Kolkata,East,Office Supplies,Pen Pack,3,20,570.04,56.02,Cash,Same Day,1,No
+1067,2024-03-07,C1251,23,Female,Jaipur,North,Electronics,Headphones,4,10,8426.68,1660.61,Cash,Express,3,No
+1068,2024-03-08,C1205,53,Male,Mumbai,West,Electronics,Tablet,3,15,58273.02,8020.91,Net Banking,Standard,3,No
+1069,2024-03-09,C1277,47,Female,Pune,West,Electronics,Phone,4,20,102238.6,8202.62,UPI,Standard,5,No
+1070,2024-03-10,C1147,46,Female,Jaipur,North,Furniture,Bookshelf,4,0,33865.62,6429.18,UPI,Standard,5,No
+1071,2024-03-11,C1058,47,Male,Bengaluru,South,Furniture,Desk,5,0,60627.02,5980.36,Card,Express,3,No
+1072,2024-03-12,C1196,30,Male,Chennai,South,Office Supplies,Notebook,4,15,387.09,73.64,UPI,Express,4,No
+1073,2024-03-13,C1250,27,Female,Chennai,South,Electronics,Laptop,3,10,187345.4,36716.83,Net Banking,Express,3,No
+1074,2024-03-14,C1196,32,Female,Kolkata,East,Office Supplies,Printer,3,5,28116.37,3592.18,UPI,Express,4,No
+1075,2024-03-15,C1169,24,Female,Kolkata,East,Furniture,Bookshelf,2,15,16722.36,1760.02,UPI,Same Day,4,Yes
+1076,2024-03-16,C1173,57,Female,Bengaluru,South,Office Supplies,Notebook,2,0,238.54,65.32,UPI,Express,5,No
+1077,2024-03-17,C1147,32,Male,Pune,West,Furniture,Bookshelf,4,20,26126.78,2447.67,Net Banking,Standard,1,No
+1078,2024-03-18,C1150,40,Female,Bengaluru,South,Office Supplies,Pen Pack,3,0,681.9,163.13,Net Banking,Standard,2,No
+1079,2024-03-19,C1195,57,Male,Kolkata,East,Electronics,Monitor,2,5,26647.9,5380.17,Net Banking,Same Day,2,No
+1080,2024-03-20,C1238,36,Male,Jaipur,North,Furniture,Bookshelf,3,15,21826.95,1787.18,UPI,Express,3,No
+1081,2024-03-21,C1196,48,Male,Chennai,South,Furniture,Bookshelf,4,10,32120.3,4510.47,Card,Express,5,No
+1082,2024-03-22,C1140,18,Male,Chennai,South,Office Supplies,Pen Pack,3,0,821.69,173.91,Net Banking,Express,2,No
+1083,2024-03-23,C1070,58,Male,Pune,West,Furniture,Chair,2,20,10641.4,2459.39,UPI,Express,4,Yes
+1084,2024-03-24,C1212,29,Male,Pune,West,Office Supplies,Pen Pack,2,0,540.96,78.63,Card,Same Day,3,No
+1085,2024-03-25,C1173,25,Female,Chennai,South,Electronics,Tablet,3,15,61344.05,8528.56,UPI,Standard,2,No
+1086,2024-03-26,C1188,61,Female,Pune,West,Electronics,Phone,4,0,114347.01,11974.16,Net Banking,Same Day,3,No
+1087,2024-03-27,C1113,59,Male,Hyderabad,South,Office Supplies,Printer,1,20,7753.3,1490.82,Net Banking,Same Day,3,No
+1088,2024-03-28,C1049,33,Male,Mumbai,West,Electronics,Tablet,1,0,21139.2,3773.87,Net Banking,Express,3,No
+1089,2024-03-29,C1208,35,Male,Kolkata,East,Electronics,Monitor,2,15,26290.1,6486.78,Cash,Standard,4,No
+1090,2024-03-30,C1183,21,Female,Hyderabad,South,Furniture,Sofa,1,10,31780.13,8757.6,Cash,Standard,1,No
+1091,2024-03-31,C1170,33,Male,Mumbai,West,Furniture,Bookshelf,2,20,15756.75,1419.93,Card,Standard,5,No
+1092,2024-04-01,C1141,27,Male,Hyderabad,South,Furniture,Chair,3,5,21101.69,4203.38,Cash,Standard,1,Yes
+1093,2024-04-02,C1135,21,Male,Bengaluru,South,Electronics,Laptop,3,5,188542.0,15678.44,Net Banking,Same Day,1,No
+1094,2024-04-03,C1113,57,Male,Jaipur,North,Office Supplies,Printer,3,20,22004.64,3749.61,Cash,Express,1,Yes
+1095,2024-04-04,C1037,23,Female,Jaipur,North,Office Supplies,Notebook,4,0,479.07,125.49,Card,Standard,2,No
+1096,2024-04-05,C1220,24,Male,Pune,West,Office Supplies,Notebook,5,20,460.31,83.37,Card,Express,4,No
+1097,2024-04-06,C1218,38,Female,Kolkata,East,Furniture,Sofa,4,15,117000.55,11585.06,Cash,Standard,4,No
+1098,2024-04-07,C1066,53,Male,Mumbai,West,Electronics,Phone,1,15,23442.48,5339.24,Cash,Same Day,1,No
+1099,2024-04-08,C1180,24,Male,Pune,West,Furniture,Bookshelf,4,0,39372.47,7877.72,Card,Same Day,4,No
+1100,2024-04-09,C1115,45,Male,Mumbai,West,Furniture,Sofa,5,10,145368.89,19728.54,Cash,Standard,2,No
+1101,2024-04-10,C1205,22,Male,Chennai,South,Furniture,Sofa,3,0,98309.52,10681.36,UPI,Standard,5,No
+1102,2024-04-11,C1166,54,Male,Kolkata,East,Office Supplies,Notebook,4,10,402.4,57.27,UPI,Standard,2,No
+1103,2024-04-12,C1226,44,Female,Delhi,North,Furniture,Bookshelf,1,10,8007.84,1319.72,Card,Same Day,1,No
+1104,2024-04-13,C1023,32,Female,Kolkata,East,Electronics,Phone,3,20,71807.51,15325.63,UPI,Standard,2,No
+1105,2024-04-14,C1220,29,Male,Hyderabad,South,Electronics,Tablet,3,10,57358.09,4677.32,Net Banking,Same Day,2,No
+1106,2024-04-15,C1039,38,Female,Pune,West,Electronics,Phone,4,0,118469.27,20370.89,Net Banking,Same Day,4,No
+1107,2024-04-16,C1235,62,Female,Mumbai,West,Office Supplies,Notebook,1,10,100.91,27.2,UPI,Express,1,No
+1108,2024-04-17,C1173,32,Female,Kolkata,East,Electronics,Monitor,4,20,43955.01,11169.18,Card,Standard,5,No
+1109,2024-04-18,C1101,29,Male,Hyderabad,South,Furniture,Sofa,3,5,94488.56,10326.55,UPI,Standard,4,No
+1110,2024-04-19,C1161,27,Female,Jaipur,North,Furniture,Bookshelf,5,20,34727.1,9521.98,UPI,Express,4,No
+1111,2024-04-20,C1231,20,Male,Chennai,South,Electronics,Monitor,1,10,13519.81,1920.92,Cash,Express,1,No
+1112,2024-04-21,C1021,46,Male,Kolkata,East,Office Supplies,Printer,5,20,39270.47,8945.19,Cash,Same Day,4,No
+1113,2024-04-22,C1043,50,Male,Bengaluru,South,Electronics,Laptop,4,0,276170.27,68345.36,UPI,Standard,4,No
+1114,2024-04-23,C1026,58,Female,Bengaluru,South,Furniture,Sofa,3,10,92372.17,21697.57,UPI,Express,1,No
+1115,2024-04-24,C1298,60,Male,Kolkata,East,Furniture,Desk,3,20,30950.09,4539.52,Cash,Express,4,No
+1116,2024-04-25,C1065,60,Male,Mumbai,West,Furniture,Desk,5,15,52463.63,7643.71,Net Banking,Same Day,3,Yes
+1117,2024-04-26,C1098,32,Male,Pune,West,Furniture,Desk,2,5,22078.3,5149.35,Card,Standard,3,No
+1118,2024-04-27,C1083,29,Male,Delhi,North,Furniture,Bookshelf,3,20,20006.13,3107.83,Net Banking,Standard,4,No
+1119,2024-04-28,C1119,52,Male,Hyderabad,South,Office Supplies,Printer,5,10,42544.37,10072.81,Cash,Express,2,No
+1120,2024-04-29,C1082,30,Male,Jaipur,North,Office Supplies,Printer,3,15,22963.34,3759.84,Cash,Standard,4,No
+1121,2024-04-30,C1139,46,Male,Mumbai,West,Office Supplies,Pen Pack,5,0,1196.27,278.28,Net Banking,Standard,2,No
+1122,2024-05-01,C1197,23,Female,Pune,West,Electronics,Laptop,4,0,254615.61,39412.53,Card,Standard,3,No
+1123,2024-05-02,C1071,63,Female,Pune,West,Electronics,Tablet,2,0,42124.54,10360.63,Net Banking,Same Day,1,No
+1124,2024-05-03,C1270,45,Male,Delhi,North,Furniture,Desk,2,5,23022.55,5190.36,Cash,Standard,3,No
+1125,2024-05-04,C1255,56,Male,Delhi,North,Furniture,Chair,4,20,22207.87,2269.01,Card,Same Day,2,No
+1126,2024-05-05,C1043,51,Female,Kolkata,East,Electronics,Laptop,5,10,277323.01,45290.6,UPI,Same Day,5,No
+1127,2024-05-06,C1129,65,Male,Delhi,North,Office Supplies,Notebook,4,0,493.02,136.18,Cash,Standard,3,No
+1128,2024-05-07,C1089,61,Female,Mumbai,West,Electronics,Monitor,3,5,38854.07,7351.3,Net Banking,Same Day,2,No
+1129,2024-05-08,C1102,20,Female,Mumbai,West,Office Supplies,Pen Pack,4,0,958.69,85.09,Cash,Same Day,4,No
+1130,2024-05-09,C1024,59,Female,Jaipur,North,Furniture,Desk,1,5,10912.33,2754.58,Cash,Standard,3,No
+1131,2024-05-10,C1254,41,Female,Kolkata,East,Office Supplies,Pen Pack,4,15,822.64,96.55,UPI,Same Day,4,No
+1132,2024-05-11,C1167,60,Female,Kolkata,East,Electronics,Monitor,2,20,23010.08,2312.96,Cash,Express,5,No
+1133,2024-05-12,C1180,57,Female,Bengaluru,South,Office Supplies,Pen Pack,4,10,890.48,200.68,Cash,Same Day,1,No
+1134,2024-05-13,C1224,20,Male,Kolkata,East,Furniture,Sofa,5,5,181305.25,19681.75,UPI,Standard,3,No
+1135,2024-05-14,C1189,41,Female,Kolkata,East,Electronics,Monitor,1,20,11168.25,1898.43,UPI,Same Day,2,No
+1136,2024-05-15,C1095,49,Female,Pune,West,Office Supplies,Notebook,3,10,307.77,31.61,UPI,Express,3,No
+1137,2024-05-16,C1037,46,Male,Hyderabad,South,Electronics,Monitor,3,15,35956.36,3852.57,Net Banking,Standard,3,No
+1138,2024-05-17,C1089,41,Male,Mumbai,West,Electronics,Headphones,5,10,12130.5,3035.93,UPI,Standard,2,No
+1139,2024-05-18,C1282,26,Male,Jaipur,North,Electronics,Laptop,3,20,158255.06,27454.27,UPI,Express,4,No
+1140,2024-05-19,C1037,46,Female,Kolkata,East,Office Supplies,Notebook,5,0,555.04,79.6,Cash,Standard,5,No
+1141,2024-05-20,C1063,51,Male,Bengaluru,South,Electronics,Tablet,4,20,76182.83,6938.93,Cash,Standard,2,No
+1142,2024-05-21,C1282,35,Male,Hyderabad,South,Furniture,Sofa,5,10,168396.91,21911.98,Cash,Same Day,5,No
+1143,2024-05-22,C1172,54,Male,Bengaluru,South,Electronics,Monitor,5,5,66564.61,13638.81,UPI,Standard,1,No
+1144,2024-05-23,C1254,58,Female,Chennai,South,Furniture,Bookshelf,2,20,14159.77,2942.38,Cash,Express,2,No
+1145,2024-05-24,C1237,31,Female,Chennai,South,Office Supplies,Printer,1,0,8384.54,1367.72,Card,Express,3,No
+1146,2024-05-25,C1238,25,Female,Kolkata,East,Electronics,Tablet,3,20,53451.04,7687.5,Net Banking,Standard,2,No
+1147,2024-05-26,C1081,38,Female,Delhi,North,Furniture,Desk,4,20,37771.27,10294.08,Card,Standard,4,No
+1148,2024-05-27,C1258,47,Male,Jaipur,North,Office Supplies,Printer,3,15,20761.38,5585.78,Card,Same Day,3,Yes
+1149,2024-05-28,C1240,36,Male,Delhi,North,Furniture,Desk,4,20,41336.37,8715.86,UPI,Express,2,No
+1150,2024-05-29,C1099,41,Female,Pune,West,Office Supplies,Notebook,3,0,352.84,68.47,UPI,Express,5,No
+1151,2024-05-30,C1191,39,Female,Chennai,South,Electronics,Monitor,5,0,69429.95,6896.91,Card,Standard,5,No
+1152,2024-05-31,C1242,51,Female,Kolkata,East,Electronics,Headphones,1,0,2269.46,505.45,Card,Same Day,5,No
+1153,2024-06-01,C1153,55,Female,Pune,West,Electronics,Monitor,3,5,41834.76,8505.01,Net Banking,Same Day,5,No
+1154,2024-06-02,C1298,37,Male,Jaipur,North,Electronics,Laptop,3,10,181600.6,50118.06,Net Banking,Express,5,No
+1155,2024-06-03,C1194,27,Male,Hyderabad,South,Office Supplies,Pen Pack,1,20,199.22,36.82,UPI,Same Day,1,No
+1156,2024-06-04,C1210,50,Female,Delhi,North,Office Supplies,Printer,3,15,21350.07,4656.45,UPI,Same Day,2,No
+1157,2024-06-05,C1088,47,Female,Hyderabad,South,Electronics,Headphones,3,15,6407.48,914.67,Cash,Same Day,3,No
+1158,2024-06-06,C1152,36,Male,Jaipur,North,Furniture,Chair,2,10,12746.38,1592.96,Net Banking,Express,4,No
+1159,2024-06-07,C1202,40,Male,Chennai,South,Furniture,Desk,1,20,9939.11,1549.89,Cash,Standard,3,No
+1160,2024-06-08,C1138,53,Female,Pune,West,Office Supplies,Printer,3,15,21637.2,5313.89,Card,Standard,5,No
+1161,2024-06-09,C1051,44,Female,Hyderabad,South,Furniture,Chair,1,20,5292.75,669.89,Net Banking,Standard,2,Yes
+1162,2024-06-10,C1147,38,Female,Bengaluru,South,Office Supplies,Notebook,4,15,420.28,97.16,UPI,Standard,5,No
+1163,2024-06-11,C1203,49,Male,Delhi,North,Electronics,Tablet,4,5,90855.19,7928.75,Cash,Standard,1,No
+1164,2024-06-12,C1252,26,Female,Mumbai,West,Furniture,Sofa,3,15,97980.43,18485.0,Cash,Standard,1,No
+1165,2024-06-13,C1172,36,Male,Bengaluru,South,Office Supplies,Pen Pack,4,10,939.35,77.79,Card,Same Day,4,No
+1166,2024-06-14,C1165,33,Male,Pune,West,Electronics,Phone,4,0,112434.75,12156.71,Cash,Express,2,No
+1167,2024-06-15,C1184,62,Male,Chennai,South,Furniture,Sofa,3,20,87744.43,7220.24,UPI,Same Day,1,No
+1168,2024-06-16,C1159,62,Male,Chennai,South,Electronics,Tablet,4,20,76357.33,19666.62,Cash,Express,5,No
+1169,2024-06-17,C1191,44,Female,Hyderabad,South,Electronics,Tablet,4,5,82847.24,23012.28,Card,Standard,5,No
+1170,2024-06-18,C1280,50,Male,Jaipur,North,Electronics,Headphones,3,0,8125.87,832.43,Card,Standard,3,No
+1171,2024-06-19,C1228,21,Female,Jaipur,North,Electronics,Phone,2,20,47892.75,12441.48,Card,Same Day,4,No
+1172,2024-06-20,C1001,65,Male,Delhi,North,Electronics,Headphones,4,10,9401.9,1496.69,UPI,Standard,4,No
+1173,2024-06-21,C1146,44,Male,Mumbai,West,Electronics,Headphones,1,0,2743.07,478.43,Card,Same Day,4,No
+1174,2024-06-22,C1276,26,Female,Kolkata,East,Office Supplies,Printer,4,15,28031.13,7647.7,UPI,Standard,5,No
+1175,2024-06-23,C1237,61,Female,Bengaluru,South,Office Supplies,Pen Pack,2,0,525.62,144.91,Net Banking,Standard,2,No
+1176,2024-06-24,C1057,20,Female,Pune,West,Electronics,Tablet,3,5,68185.13,15341.98,UPI,Standard,2,No
+1177,2024-06-25,C1024,33,Male,Mumbai,West,Electronics,Monitor,1,15,12999.35,2868.4,Net Banking,Express,2,No
+1178,2024-06-26,C1294,38,Female,Hyderabad,South,Electronics,Laptop,2,20,114264.46,14492.42,Card,Express,2,No
+1179,2024-06-27,C1089,58,Female,Hyderabad,South,Office Supplies,Notebook,3,10,295.55,79.71,Net Banking,Standard,3,No
+1180,2024-06-28,C1275,48,Male,Pune,West,Office Supplies,Pen Pack,4,15,790.37,122.74,Card,Express,2,No
+1181,2024-06-29,C1124,34,Male,Delhi,North,Electronics,Headphones,4,15,8597.39,918.36,Cash,Same Day,1,No
+1182,2024-06-30,C1020,22,Male,Pune,West,Electronics,Phone,5,5,129718.79,20162.66,Card,Express,2,No
+1183,2024-07-01,C1245,33,Male,Chennai,South,Electronics,Laptop,2,5,134913.32,13958.57,Net Banking,Standard,5,No
+1184,2024-07-02,C1184,50,Female,Chennai,South,Office Supplies,Notebook,4,20,395.42,56.03,Net Banking,Standard,4,No
+1185,2024-07-03,C1074,19,Female,Hyderabad,South,Furniture,Sofa,3,15,81141.02,20513.83,Net Banking,Express,2,No
+1186,2024-07-04,C1172,34,Female,Pune,West,Furniture,Chair,4,20,23893.46,4297.49,Net Banking,Express,2,No
+1187,2024-07-05,C1030,51,Male,Bengaluru,South,Electronics,Tablet,5,15,87591.69,22587.52,UPI,Same Day,1,Yes
+1188,2024-07-06,C1258,47,Female,Kolkata,East,Electronics,Tablet,2,0,45823.09,3749.63,UPI,Same Day,5,No
+1189,2024-07-07,C1271,64,Female,Jaipur,North,Electronics,Laptop,1,20,52537.09,4327.49,Cash,Standard,5,No
+1190,2024-07-08,C1269,34,Female,Bengaluru,South,Electronics,Phone,1,20,22314.71,2641.76,Cash,Express,1,No
+1191,2024-07-09,C1041,59,Male,Kolkata,East,Office Supplies,Printer,5,5,46941.49,5875.73,UPI,Express,4,No
+1192,2024-07-10,C1169,54,Male,Jaipur,North,Electronics,Laptop,1,5,56596.17,14096.18,UPI,Standard,2,No
+1193,2024-07-11,C1278,54,Male,Jaipur,North,Furniture,Desk,1,0,12442.63,1693.13,Card,Express,1,No
+1194,2024-07-12,C1290,42,Female,Bengaluru,South,Office Supplies,Pen Pack,4,0,959.86,185.05,Net Banking,Same Day,2,No
+1195,2024-07-13,C1203,38,Male,Pune,West,Electronics,Laptop,1,15,52290.19,4978.22,Cash,Express,4,No
+1196,2024-07-14,C1194,23,Female,Pune,West,Electronics,Headphones,4,15,7965.75,1570.65,Card,Same Day,1,No
+1197,2024-07-15,C1054,23,Male,Chennai,South,Electronics,Tablet,4,5,87607.04,12557.21,Cash,Express,3,No
+1198,2024-07-16,C1262,44,Male,Mumbai,West,Electronics,Tablet,1,5,20611.49,3944.98,UPI,Standard,3,No
+1199,2024-07-17,C1211,42,Male,Mumbai,West,Electronics,Monitor,5,10,72410.2,5971.53,Card,Same Day,5,No
+1200,2024-07-18,C1032,28,Female,Kolkata,East,Electronics,Tablet,2,10,38024.96,6792.2,Cash,Express,3,No
+1201,2024-07-19,C1100,47,Male,Mumbai,West,Furniture,Sofa,3,5,104156.94,18660.81,Card,Express,1,No
+1202,2024-07-20,C1069,37,Female,Pune,West,Electronics,Monitor,4,10,53354.41,8863.41,Card,Express,3,No
+1203,2024-07-21,C1166,42,Female,Kolkata,East,Furniture,Sofa,3,15,97599.57,23072.04,Net Banking,Express,1,No
+1204,2024-07-22,C1236,63,Male,Hyderabad,South,Electronics,Monitor,5,5,73839.41,14030.95,Net Banking,Express,1,No
+1205,2024-07-23,C1216,42,Male,Jaipur,North,Electronics,Tablet,3,5,59598.63,6605.24,Net Banking,Same Day,4,No
+1206,2024-07-24,C1184,62,Male,Kolkata,East,Electronics,Headphones,5,15,10717.75,2552.37,UPI,Standard,3,No
+1207,2024-07-25,C1005,24,Female,Delhi,North,Electronics,Monitor,4,10,59029.74,9804.32,Card,Same Day,5,No
+1208,2024-07-26,C1256,27,Female,Hyderabad,South,Office Supplies,Printer,3,15,22780.46,4918.55,UPI,Express,1,No
+1209,2024-07-27,C1105,51,Female,Kolkata,East,Electronics,Phone,1,5,27635.47,4107.0,Cash,Express,1,No
+1210,2024-07-28,C1011,39,Male,Jaipur,North,Furniture,Sofa,1,10,28631.5,6360.65,Card,Same Day,2,No
+1211,2024-07-29,C1118,43,Male,Bengaluru,South,Electronics,Headphones,2,10,4553.86,1237.25,Card,Same Day,4,No
+1212,2024-07-30,C1002,63,Male,Delhi,North,Office Supplies,Pen Pack,5,5,1175.52,195.03,Card,Express,1,No
+1213,2024-07-31,C1134,60,Female,Mumbai,West,Electronics,Headphones,2,10,4343.39,744.93,Cash,Same Day,4,No
+1214,2024-08-01,C1088,61,Female,Kolkata,East,Electronics,Monitor,1,10,13100.36,2247.66,UPI,Same Day,2,No
+1215,2024-08-02,C1261,42,Female,Mumbai,West,Furniture,Chair,3,0,19668.79,4301.31,Card,Same Day,4,No
+1216,2024-08-03,C1071,29,Female,Bengaluru,South,Office Supplies,Printer,5,5,43219.5,7689.98,Net Banking,Same Day,1,No
+1217,2024-08-04,C1258,59,Female,Delhi,North,Office Supplies,Printer,2,5,18178.04,4958.35,Net Banking,Same Day,4,No
+1218,2024-08-05,C1112,36,Male,Jaipur,North,Office Supplies,Printer,2,0,18235.43,4361.48,Cash,Standard,5,No
+1219,2024-08-06,C1058,35,Female,Bengaluru,South,Office Supplies,Printer,5,15,38630.41,3965.11,UPI,Same Day,4,No
+1220,2024-08-07,C1230,34,Female,Hyderabad,South,Office Supplies,Notebook,1,5,109.39,30.61,UPI,Express,1,No
+1221,2024-08-08,C1219,28,Male,Hyderabad,South,Office Supplies,Pen Pack,5,10,1206.24,243.72,Card,Standard,1,No
+1222,2024-08-09,C1149,36,Female,Pune,West,Electronics,Headphones,3,20,6046.52,875.12,UPI,Standard,4,Yes
+1223,2024-08-10,C1126,61,Female,Chennai,South,Furniture,Bookshelf,2,5,16243.9,3610.68,Net Banking,Standard,5,No
+1224,2024-08-11,C1047,43,Female,Kolkata,East,Office Supplies,Notebook,4,0,492.83,126.18,Cash,Express,4,No
+1225,2024-08-12,C1032,52,Female,Delhi,North,Office Supplies,Pen Pack,1,15,218.23,47.89,Card,Express,2,No
+1226,2024-08-13,C1248,39,Male,Chennai,South,Furniture,Sofa,3,10,95394.17,10123.12,UPI,Standard,4,Yes
+1227,2024-08-14,C1103,62,Male,Mumbai,West,Electronics,Tablet,4,15,67330.11,18287.29,Cash,Standard,3,No
+1228,2024-08-15,C1026,43,Female,Pune,West,Furniture,Desk,1,10,11155.34,2340.19,Card,Express,1,No
+1229,2024-08-16,C1227,18,Male,Delhi,North,Furniture,Chair,4,0,25943.12,3249.07,Cash,Standard,4,No
+1230,2024-08-17,C1052,38,Female,Jaipur,North,Electronics,Phone,2,15,46811.18,11290.45,Cash,Standard,4,No
+1231,2024-08-18,C1225,40,Male,Bengaluru,South,Electronics,Phone,5,20,108203.39,22723.15,Card,Express,5,No
+1232,2024-08-19,C1196,40,Female,Hyderabad,South,Electronics,Phone,1,5,29938.94,5925.36,Cash,Standard,2,No
+1233,2024-08-20,C1013,60,Female,Mumbai,West,Furniture,Chair,5,20,28560.04,5755.38,Card,Same Day,5,No
+1234,2024-08-21,C1122,49,Female,Hyderabad,South,Office Supplies,Pen Pack,4,10,926.31,219.31,UPI,Standard,4,No
+1235,2024-08-22,C1291,44,Female,Mumbai,West,Electronics,Headphones,1,10,2445.27,260.17,Card,Express,1,Yes
+1236,2024-08-23,C1203,50,Female,Mumbai,West,Electronics,Laptop,3,5,168200.59,15490.23,Net Banking,Express,4,No
+1237,2024-08-24,C1079,52,Female,Bengaluru,South,Furniture,Desk,1,10,9890.69,2612.97,Net Banking,Same Day,1,No
+1238,2024-08-25,C1059,47,Male,Kolkata,East,Office Supplies,Pen Pack,2,0,474.45,125.69,Cash,Same Day,2,No
+1239,2024-08-26,C1267,51,Female,Delhi,North,Office Supplies,Pen Pack,2,0,466.38,126.2,Card,Express,2,No
+1240,2024-08-27,C1295,58,Male,Mumbai,West,Electronics,Laptop,3,15,158191.16,14676.09,Net Banking,Express,5,No
+1241,2024-08-28,C1052,54,Male,Delhi,North,Office Supplies,Printer,5,5,41618.73,5453.02,Card,Same Day,5,Yes
+1242,2024-08-29,C1076,29,Male,Delhi,North,Electronics,Laptop,2,0,129265.88,20242.51,Net Banking,Standard,3,No
+1243,2024-08-30,C1061,50,Male,Kolkata,East,Office Supplies,Pen Pack,3,10,719.01,139.71,Card,Standard,5,Yes
+1244,2024-08-31,C1044,53,Female,Kolkata,East,Electronics,Phone,4,10,113908.19,16190.86,UPI,Express,2,No
+1245,2024-09-01,C1252,30,Male,Chennai,South,Office Supplies,Pen Pack,5,5,1178.93,233.83,Card,Standard,4,Yes
+1246,2024-09-02,C1192,65,Female,Hyderabad,South,Electronics,Headphones,3,0,8176.49,656.51,UPI,Standard,5,No
+1247,2024-09-03,C1118,51,Female,Kolkata,East,Office Supplies,Printer,1,5,8911.93,878.76,Cash,Express,1,No
+1248,2024-09-04,C1222,60,Male,Mumbai,West,Electronics,Headphones,2,15,3888.61,752.69,Card,Express,3,No
+1249,2024-09-05,C1103,26,Male,Kolkata,East,Office Supplies,Pen Pack,3,10,668.62,84.73,Card,Standard,2,No
+1250,2024-09-06,C1106,46,Female,Jaipur,North,Furniture,Sofa,4,0,141005.89,38484.31,Net Banking,Express,1,No
+1251,2024-09-07,C1167,27,Male,Bengaluru,South,Furniture,Bookshelf,3,20,19614.22,4848.34,Card,Express,4,No
+1252,2024-09-08,C1207,46,Male,Delhi,North,Furniture,Bookshelf,3,10,25855.64,2967.54,UPI,Express,1,No
+1253,2024-09-09,C1190,61,Male,Mumbai,West,Electronics,Laptop,1,5,57189.33,13996.21,Cash,Standard,1,No
+1254,2024-09-10,C1169,25,Male,Hyderabad,South,Furniture,Bookshelf,4,5,31409.13,7835.17,Net Banking,Standard,2,No
+1255,2024-09-11,C1088,40,Male,Kolkata,East,Office Supplies,Pen Pack,4,15,770.01,166.82,Card,Express,3,No
+1256,2024-09-12,C1255,44,Female,Bengaluru,South,Electronics,Laptop,5,20,266082.81,55732.56,UPI,Standard,3,No
+1257,2024-09-13,C1278,19,Female,Bengaluru,South,Office Supplies,Notebook,2,20,182.37,50.85,Cash,Express,5,No
+1258,2024-09-14,C1163,56,Male,Pune,West,Electronics,Monitor,5,10,65993.15,7652.77,UPI,Express,1,No
+1259,2024-09-15,C1136,52,Male,Pune,West,Electronics,Monitor,2,5,26220.77,5542.36,Card,Same Day,4,No
+1260,2024-09-16,C1183,55,Male,Bengaluru,South,Electronics,Tablet,2,20,33918.75,7720.62,Cash,Same Day,5,No
+1261,2024-09-17,C1028,32,Male,Hyderabad,South,Office Supplies,Printer,5,10,37872.01,3317.31,UPI,Same Day,4,Yes
+1262,2024-09-18,C1165,21,Male,Pune,West,Electronics,Monitor,2,5,27592.33,3186.69,Card,Same Day,2,No
+1263,2024-09-19,C1165,26,Male,Pune,West,Electronics,Phone,3,15,77816.05,11463.26,Net Banking,Same Day,4,No
+1264,2024-09-20,C1089,42,Female,Bengaluru,South,Office Supplies,Pen Pack,5,20,1057.4,131.8,Cash,Standard,2,Yes
+1265,2024-09-21,C1113,58,Male,Kolkata,East,Electronics,Monitor,1,5,14541.81,3842.06,Net Banking,Standard,3,No
+1266,2024-09-22,C1171,46,Male,Hyderabad,South,Furniture,Sofa,3,5,102466.93,27934.12,Cash,Standard,2,No
+1267,2024-09-23,C1214,28,Female,Pune,West,Furniture,Desk,1,0,10915.55,1829.93,Net Banking,Express,3,No
+1268,2024-09-24,C1083,46,Male,Kolkata,East,Electronics,Phone,4,20,98898.62,21503.73,UPI,Express,1,No
+1269,2024-09-25,C1038,53,Male,Chennai,South,Electronics,Phone,1,10,25218.57,3911.19,Cash,Same Day,5,No
+1270,2024-09-26,C1051,39,Male,Delhi,North,Office Supplies,Notebook,2,20,206.97,23.06,Card,Express,5,No
+1271,2024-09-27,C1292,53,Female,Chennai,South,Furniture,Bookshelf,3,10,23024.48,2070.52,Card,Standard,3,Yes
+1272,2024-09-28,C1105,28,Female,Kolkata,East,Electronics,Phone,3,20,71716.73,7128.45,UPI,Express,1,No
+1273,2024-09-29,C1094,41,Female,Kolkata,East,Office Supplies,Printer,4,10,29750.57,5617.66,Cash,Standard,4,Yes
+1274,2024-09-30,C1031,27,Male,Chennai,South,Office Supplies,Printer,4,10,30626.05,4095.08,UPI,Same Day,3,No
+1275,2024-10-01,C1267,44,Female,Kolkata,East,Electronics,Monitor,2,20,21892.72,3446.38,Card,Express,3,No
+1276,2024-10-02,C1292,61,Male,Kolkata,East,Office Supplies,Pen Pack,1,20,202.85,37.2,UPI,Express,2,No
+1277,2024-10-03,C1222,30,Male,Hyderabad,South,Furniture,Chair,2,0,13785.45,3827.61,Cash,Express,1,No
+1278,2024-10-04,C1234,18,Female,Kolkata,East,Electronics,Headphones,4,20,7721.8,1044.3,UPI,Express,2,No
+1279,2024-10-05,C1176,44,Female,Mumbai,West,Electronics,Phone,5,0,158572.37,40197.31,Net Banking,Same Day,4,No
+1280,2024-10-06,C1205,20,Female,Jaipur,North,Electronics,Laptop,2,10,114729.59,23364.55,Cash,Same Day,2,Yes
+1281,2024-10-07,C1159,35,Female,Jaipur,North,Furniture,Desk,3,0,34832.64,8315.61,UPI,Standard,2,No
+1282,2024-10-08,C1226,31,Female,Jaipur,North,Furniture,Sofa,3,15,91123.88,8917.14,Net Banking,Same Day,3,Yes
+1283,2024-10-09,C1268,54,Male,Bengaluru,South,Electronics,Phone,3,20,70608.75,16670.96,Card,Standard,2,Yes
+1284,2024-10-10,C1140,41,Female,Hyderabad,South,Electronics,Laptop,4,0,281737.62,62243.39,Net Banking,Same Day,1,Yes
+1285,2024-10-11,C1242,55,Female,Hyderabad,South,Furniture,Sofa,4,20,110792.72,30147.15,Cash,Standard,3,No
+1286,2024-10-12,C1109,32,Male,Chennai,South,Electronics,Laptop,4,0,242471.19,47148.91,Card,Express,4,No
+1287,2024-10-13,C1004,32,Female,Delhi,North,Furniture,Bookshelf,1,15,8279.62,1734.37,Cash,Same Day,3,No
+1288,2024-10-14,C1266,57,Female,Kolkata,East,Furniture,Sofa,4,10,118898.87,16696.85,UPI,Standard,5,No
+1289,2024-10-15,C1166,35,Female,Chennai,South,Furniture,Desk,1,15,9310.23,2585.19,Cash,Standard,2,No
+1290,2024-10-16,C1013,59,Female,Hyderabad,South,Electronics,Laptop,5,15,285119.3,61628.86,Cash,Express,4,No
+1291,2024-10-17,C1097,39,Male,Kolkata,East,Office Supplies,Pen Pack,1,20,208.32,40.5,Net Banking,Same Day,3,No
+1292,2024-10-18,C1132,64,Male,Chennai,South,Electronics,Tablet,5,5,100190.09,17448.72,Cash,Same Day,1,No
+1293,2024-10-19,C1133,55,Female,Pune,West,Furniture,Chair,3,15,18878.48,2761.23,Net Banking,Standard,4,Yes
+1294,2024-10-20,C1271,37,Female,Mumbai,West,Office Supplies,Printer,2,20,13305.07,2875.75,UPI,Standard,2,No
+1295,2024-10-21,C1092,23,Female,Pune,West,Office Supplies,Notebook,5,15,473.61,119.58,Cash,Same Day,2,No
+1296,2024-10-22,C1295,28,Female,Delhi,North,Electronics,Laptop,4,10,220399.09,51729.53,UPI,Standard,5,No
+1297,2024-10-23,C1102,64,Female,Kolkata,East,Office Supplies,Notebook,4,15,398.48,34.88,UPI,Express,5,No
+1298,2024-10-24,C1159,26,Male,Delhi,North,Furniture,Bookshelf,1,5,8081.91,2064.1,Net Banking,Same Day,5,No
+1299,2024-10-25,C1266,56,Female,Bengaluru,South,Electronics,Phone,1,10,29421.7,5036.56,Net Banking,Same Day,2,No
+1300,2024-10-26,C1206,19,Male,Jaipur,North,Furniture,Sofa,2,5,72459.52,19103.31,Card,Same Day,2,No
+1301,2024-10-27,C1019,42,Female,Delhi,North,Electronics,Monitor,5,5,65880.06,14640.0,UPI,Same Day,1,No
+1302,2024-10-28,C1129,48,Male,Delhi,North,Electronics,Laptop,1,15,54634.67,5721.29,Card,Same Day,1,No
+1303,2024-10-29,C1070,44,Male,Kolkata,East,Furniture,Bookshelf,1,20,6868.77,1381.49,UPI,Express,1,No
+1304,2024-10-30,C1103,40,Female,Jaipur,North,Furniture,Chair,5,5,35098.43,8644.73,Cash,Standard,1,No
+1305,2024-10-31,C1045,25,Female,Jaipur,North,Furniture,Chair,4,10,23861.91,1969.8,Card,Standard,5,No
+1306,2024-11-01,C1237,21,Male,Mumbai,West,Furniture,Desk,2,15,22393.76,3117.31,Card,Standard,3,No
+1307,2024-11-02,C1004,26,Male,Pune,West,Office Supplies,Notebook,1,0,128.43,33.14,Cash,Express,4,No
+1308,2024-11-03,C1205,43,Female,Chennai,South,Office Supplies,Pen Pack,1,10,239.17,27.88,Cash,Express,4,No
+1309,2024-11-04,C1053,44,Female,Bengaluru,South,Electronics,Phone,2,0,65778.83,16370.38,Net Banking,Standard,5,No
+1310,2024-11-05,C1210,46,Male,Pune,West,Electronics,Monitor,1,5,14201.78,2522.58,UPI,Express,3,Yes
+1311,2024-11-06,C1048,45,Male,Hyderabad,South,Furniture,Bookshelf,3,20,21699.81,4776.48,Net Banking,Express,4,No
+1312,2024-11-07,C1084,22,Female,Delhi,North,Electronics,Laptop,2,20,111255.99,27855.63,Cash,Standard,3,No
+1313,2024-11-08,C1120,23,Female,Delhi,North,Electronics,Headphones,2,20,4114.65,661.04,Net Banking,Same Day,4,No
+1314,2024-11-09,C1009,24,Female,Jaipur,North,Office Supplies,Printer,3,0,29595.62,6778.81,Net Banking,Standard,5,No
+1315,2024-11-10,C1287,31,Female,Delhi,North,Electronics,Phone,5,20,123300.91,31814.37,Cash,Express,1,No
+1316,2024-11-11,C1186,63,Female,Jaipur,North,Furniture,Sofa,5,20,142798.63,31891.45,UPI,Standard,2,Yes
+1317,2024-11-12,C1023,28,Female,Pune,West,Furniture,Sofa,3,20,84369.35,18596.63,Card,Same Day,4,No
+1318,2024-11-13,C1110,47,Male,Chennai,South,Electronics,Monitor,2,5,26338.25,6596.12,Cash,Standard,4,Yes
+1319,2024-11-14,C1255,18,Male,Mumbai,West,Office Supplies,Printer,4,20,31427.66,3360.47,Net Banking,Same Day,4,No
+1320,2024-11-15,C1198,60,Female,Bengaluru,South,Office Supplies,Pen Pack,5,5,1242.24,131.28,Net Banking,Express,5,No
+1321,2024-11-16,C1211,56,Female,Chennai,South,Office Supplies,Notebook,3,10,320.94,34.24,Cash,Same Day,5,No
+1322,2024-11-17,C1067,63,Male,Hyderabad,South,Furniture,Chair,5,10,32675.65,8634.16,Cash,Same Day,1,No
+1323,2024-11-18,C1273,36,Female,Jaipur,North,Electronics,Monitor,5,15,65971.6,17071.68,UPI,Same Day,1,Yes
+1324,2024-11-19,C1082,36,Female,Kolkata,East,Electronics,Tablet,1,0,20679.57,4757.07,Card,Standard,3,No
+1325,2024-11-20,C1287,32,Female,Delhi,North,Furniture,Sofa,4,0,143251.05,30814.05,Card,Same Day,3,Yes
+1326,2024-11-21,C1128,30,Female,Kolkata,East,Office Supplies,Notebook,4,10,472.25,42.86,Card,Same Day,3,No
+1327,2024-11-22,C1038,29,Male,Hyderabad,South,Office Supplies,Pen Pack,2,10,445.39,123.24,UPI,Express,1,No
+1328,2024-11-23,C1002,39,Female,Chennai,South,Electronics,Headphones,3,5,6641.82,1655.16,Card,Standard,2,No
+1329,2024-11-24,C1183,22,Female,Delhi,North,Furniture,Bookshelf,5,10,40423.46,7863.79,Card,Standard,5,No
+1330,2024-11-25,C1109,60,Female,Bengaluru,South,Office Supplies,Notebook,5,20,470.73,70.55,Cash,Express,3,No
+1331,2024-11-26,C1124,20,Female,Jaipur,North,Electronics,Headphones,1,0,2584.47,437.12,Net Banking,Standard,4,No
+1332,2024-11-27,C1249,20,Female,Chennai,South,Electronics,Laptop,5,10,293337.08,53313.17,Card,Express,5,No
+1333,2024-11-28,C1109,61,Female,Mumbai,West,Electronics,Tablet,5,20,79329.02,7385.08,UPI,Standard,5,No
+1334,2024-11-29,C1044,22,Male,Mumbai,West,Office Supplies,Pen Pack,2,0,495.92,72.57,Card,Express,5,No
+1335,2024-11-30,C1161,19,Female,Hyderabad,South,Furniture,Desk,4,15,40401.19,6500.13,UPI,Same Day,1,No
+1336,2024-12-01,C1257,24,Female,Mumbai,West,Office Supplies,Pen Pack,5,0,1300.22,122.89,Cash,Same Day,1,No
+1337,2024-12-02,C1069,65,Female,Jaipur,North,Office Supplies,Notebook,4,0,477.5,89.15,Cash,Same Day,2,No
+1338,2024-12-03,C1293,56,Female,Pune,West,Electronics,Laptop,5,20,241351.44,21324.52,UPI,Express,2,No
+1339,2024-12-04,C1129,30,Male,Hyderabad,South,Office Supplies,Notebook,5,5,531.35,65.97,Card,Same Day,5,Yes
+1340,2024-12-05,C1050,30,Female,Jaipur,North,Furniture,Bookshelf,5,0,43115.87,4030.15,Cash,Express,2,No
+1341,2024-12-06,C1230,39,Female,Mumbai,West,Furniture,Desk,5,0,64801.42,9302.71,Card,Same Day,5,No
+1342,2024-12-07,C1223,35,Female,Pune,West,Office Supplies,Notebook,2,0,231.03,54.79,Card,Same Day,3,No
+1343,2024-12-08,C1041,35,Male,Jaipur,North,Office Supplies,Printer,3,10,24236.68,2466.48,Card,Express,1,No
+1344,2024-12-09,C1108,20,Female,Delhi,North,Electronics,Headphones,1,20,2031.56,475.06,Net Banking,Same Day,2,No
+1345,2024-12-10,C1046,43,Female,Kolkata,East,Furniture,Chair,5,10,29193.45,5261.38,UPI,Same Day,2,No
+1346,2024-12-11,C1289,60,Male,Bengaluru,South,Electronics,Headphones,2,15,3960.34,765.42,Net Banking,Express,1,No
+1347,2024-12-12,C1105,51,Female,Jaipur,North,Furniture,Chair,1,10,6135.49,543.37,Net Banking,Express,4,Yes
+1348,2024-12-13,C1140,65,Female,Delhi,North,Furniture,Bookshelf,3,0,28100.18,5178.15,Card,Express,4,No
+1349,2024-12-14,C1207,40,Female,Mumbai,West,Electronics,Headphones,3,15,6977.66,869.28,Net Banking,Express,5,Yes
+1350,2024-12-15,C1108,27,Male,Bengaluru,South,Office Supplies,Printer,2,5,15653.64,3266.84,Card,Express,5,No
+1351,2024-12-16,C1107,55,Male,Hyderabad,South,Office Supplies,Notebook,3,0,358.67,63.04,Net Banking,Standard,2,Yes
+1352,2024-12-17,C1293,27,Male,Bengaluru,South,Electronics,Monitor,5,5,66044.82,12055.07,Card,Express,2,No
+1353,2024-12-18,C1145,23,Male,Kolkata,East,Electronics,Monitor,5,0,80677.63,18200.46,Net Banking,Same Day,4,No
+1354,2024-12-19,C1093,57,Female,Bengaluru,South,Furniture,Chair,4,20,20799.35,4087.68,Card,Same Day,3,No
+1355,2024-12-20,C1267,50,Female,Mumbai,West,Furniture,Chair,4,15,22049.33,1836.99,Card,Same Day,1,No
+1356,2024-12-21,C1060,23,Female,Jaipur,North,Electronics,Monitor,5,0,80666.29,15027.0,Card,Same Day,5,Yes
+1357,2024-12-22,C1219,32,Female,Kolkata,East,Electronics,Headphones,4,10,9674.68,2123.87,Net Banking,Express,5,No
+1358,2024-12-23,C1042,36,Female,Mumbai,West,Office Supplies,Notebook,2,10,215.01,27.2,Cash,Standard,1,Yes
+1359,2024-12-24,C1161,44,Female,Mumbai,West,Electronics,Headphones,1,15,2190.68,476.59,UPI,Standard,4,No
+1360,2024-12-25,C1203,31,Female,Chennai,South,Furniture,Desk,5,15,51659.64,10454.68,Net Banking,Standard,3,No
+1361,2024-12-26,C1070,60,Male,Jaipur,North,Furniture,Desk,3,20,27903.49,6169.43,Card,Express,2,No
+1362,2024-12-27,C1026,28,Female,Hyderabad,South,Electronics,Headphones,4,10,9541.54,1935.07,UPI,Standard,2,No
+1363,2024-12-28,C1019,64,Female,Kolkata,East,Electronics,Phone,1,10,25497.56,2447.97,Net Banking,Same Day,5,No
+1364,2024-12-29,C1265,36,Male,Delhi,North,Electronics,Tablet,4,15,67480.23,16877.72,UPI,Same Day,5,No
+1365,2024-12-30,C1080,23,Female,Hyderabad,South,Electronics,Monitor,2,0,29158.44,6152.54,Net Banking,Express,4,No
+1366,2024-12-31,C1286,55,Female,Hyderabad,South,Electronics,Headphones,1,0,2709.59,514.6,Cash,Express,2,No
+1367,2025-01-01,C1259,24,Male,Hyderabad,South,Office Supplies,Printer,4,20,25946.79,2984.06,Cash,Express,1,No
+1368,2025-01-02,C1288,48,Male,Chennai,South,Electronics,Headphones,5,10,11686.93,3193.0,Cash,Express,4,No
+1369,2025-01-03,C1112,61,Male,Delhi,North,Office Supplies,Printer,1,10,7399.44,1529.7,Cash,Express,3,No
+1370,2025-01-04,C1175,22,Male,Delhi,North,Office Supplies,Pen Pack,3,5,682.19,109.0,Net Banking,Express,3,No
+1371,2025-01-05,C1123,34,Male,Chennai,South,Electronics,Tablet,2,15,39173.6,4973.96,Card,Standard,2,No
+1372,2025-01-06,C1252,57,Male,Pune,West,Electronics,Tablet,1,0,23848.83,5131.37,UPI,Express,3,No
+1373,2025-01-07,C1261,35,Female,Pune,West,Office Supplies,Printer,5,10,40425.52,11192.98,Card,Same Day,2,Yes
+1374,2025-01-08,C1089,47,Male,Kolkata,East,Office Supplies,Printer,5,0,45022.28,7146.99,Net Banking,Express,1,Yes
+1375,2025-01-09,C1132,29,Female,Hyderabad,South,Office Supplies,Notebook,5,0,579.05,117.29,Card,Express,4,No
+1376,2025-01-10,C1190,41,Female,Pune,West,Furniture,Sofa,2,15,58594.92,9598.94,Cash,Express,2,No
+1377,2025-01-11,C1284,45,Female,Bengaluru,South,Electronics,Monitor,2,0,31324.89,7543.58,Card,Standard,2,No
+1378,2025-01-12,C1264,52,Female,Delhi,North,Electronics,Tablet,4,15,69331.7,17932.93,Net Banking,Express,3,No
+1379,2025-01-13,C1243,58,Male,Delhi,North,Office Supplies,Notebook,1,5,103.97,25.24,Net Banking,Same Day,3,No
+1380,2025-01-14,C1010,44,Male,Pune,West,Furniture,Sofa,5,20,152091.65,20006.59,Cash,Same Day,5,No
+1381,2025-01-15,C1228,23,Female,Bengaluru,South,Furniture,Desk,3,10,33522.29,5950.16,Cash,Express,2,No
+1382,2025-01-16,C1040,28,Female,Pune,West,Office Supplies,Notebook,5,20,470.86,123.09,Card,Express,3,No
+1383,2025-01-17,C1185,65,Female,Chennai,South,Electronics,Monitor,4,10,58187.07,13743.48,Net Banking,Standard,2,Yes
+1384,2025-01-18,C1040,31,Male,Bengaluru,South,Office Supplies,Pen Pack,2,10,489.64,107.79,Net Banking,Standard,1,No
+1385,2025-01-19,C1042,24,Female,Jaipur,North,Electronics,Headphones,1,0,2635.47,487.03,Card,Standard,4,No
+1386,2025-01-20,C1087,19,Male,Hyderabad,South,Furniture,Chair,3,15,18301.54,1944.64,Cash,Express,4,No
+1387,2025-01-21,C1090,55,Female,Chennai,South,Electronics,Headphones,4,5,10392.13,2281.33,Net Banking,Same Day,5,No
+1388,2025-01-22,C1187,44,Female,Pune,West,Office Supplies,Printer,5,5,45355.25,7636.56,Card,Express,1,Yes
+1389,2025-01-23,C1251,48,Female,Bengaluru,South,Furniture,Sofa,3,15,89876.52,19552.99,UPI,Express,3,No
+1390,2025-01-24,C1223,43,Male,Hyderabad,South,Electronics,Laptop,5,10,274281.4,70334.64,Card,Same Day,4,No
+1391,2025-01-25,C1139,36,Female,Hyderabad,South,Furniture,Desk,1,15,10455.66,1916.75,Net Banking,Standard,1,No
+1392,2025-01-26,C1251,30,Female,Bengaluru,South,Furniture,Desk,1,15,10440.17,1403.44,UPI,Standard,1,No
+1393,2025-01-27,C1004,32,Male,Delhi,North,Electronics,Tablet,1,10,18886.01,4212.32,Card,Standard,4,No
+1394,2025-01-28,C1016,39,Male,Pune,West,Office Supplies,Notebook,3,15,336.48,58.12,Card,Standard,3,No
+1395,2025-01-29,C1195,18,Male,Mumbai,West,Electronics,Headphones,4,5,8915.17,2213.71,Card,Express,4,No
+1396,2025-01-30,C1242,42,Female,Delhi,North,Furniture,Chair,4,0,28118.38,7772.57,Cash,Standard,1,No
+1397,2025-01-31,C1111,25,Male,Mumbai,West,Furniture,Desk,4,10,40596.97,10453.88,Net Banking,Express,1,No
+1398,2025-02-01,C1021,55,Female,Chennai,South,Electronics,Monitor,1,15,13487.32,1103.07,Card,Express,1,No
+1399,2025-02-02,C1030,21,Female,Bengaluru,South,Office Supplies,Printer,1,20,6967.33,1908.56,Card,Same Day,5,No
+1400,2025-02-03,C1177,46,Male,Bengaluru,South,Office Supplies,Printer,2,10,17760.63,4221.92,UPI,Same Day,4,No
+1401,2025-02-04,C1277,62,Female,Bengaluru,South,Furniture,Desk,1,15,10621.52,2037.26,Card,Same Day,2,No
+1402,2025-02-05,C1283,28,Male,Pune,West,Furniture,Sofa,4,10,135265.08,27017.3,Card,Express,3,No
+1403,2025-02-06,C1009,57,Female,Pune,West,Office Supplies,Printer,1,20,7025.82,822.77,Card,Express,1,No
+1404,2025-02-07,C1144,38,Female,Kolkata,East,Furniture,Chair,5,15,31331.12,3472.31,Cash,Standard,1,No
+1405,2025-02-08,C1248,30,Male,Mumbai,West,Electronics,Laptop,2,5,132725.27,15982.22,UPI,Same Day,4,No
+1406,2025-02-09,C1106,59,Female,Chennai,South,Electronics,Laptop,3,5,189175.58,17815.57,UPI,Express,1,No
+1407,2025-02-10,C1036,37,Male,Kolkata,East,Furniture,Sofa,1,20,26688.57,2352.08,Card,Same Day,1,No
+1408,2025-02-11,C1291,58,Male,Hyderabad,South,Electronics,Headphones,4,5,8916.93,1884.82,Net Banking,Same Day,1,No
+1409,2025-02-12,C1092,53,Female,Pune,West,Furniture,Bookshelf,4,15,32942.88,3734.47,Cash,Same Day,2,No
+1410,2025-02-13,C1190,44,Female,Jaipur,North,Furniture,Sofa,3,20,92256.58,13370.82,Cash,Same Day,2,No
+1411,2025-02-14,C1203,18,Male,Hyderabad,South,Office Supplies,Notebook,5,10,524.88,89.48,Cash,Same Day,1,No
+1412,2025-02-15,C1161,19,Female,Bengaluru,South,Furniture,Desk,1,10,11846.29,1456.67,Card,Standard,1,No
+1413,2025-02-16,C1119,34,Female,Pune,West,Electronics,Tablet,2,10,38547.3,7571.89,UPI,Same Day,4,No
+1414,2025-02-17,C1295,24,Female,Hyderabad,South,Office Supplies,Pen Pack,1,10,238.18,27.29,UPI,Same Day,5,No
+1415,2025-02-18,C1061,32,Male,Mumbai,West,Electronics,Laptop,3,10,188830.72,31508.46,Net Banking,Standard,3,No
+1416,2025-02-19,C1113,27,Male,Delhi,North,Furniture,Sofa,5,20,130188.24,23496.42,Net Banking,Express,5,No
+1417,2025-02-20,C1172,23,Female,Mumbai,West,Furniture,Chair,4,10,26643.3,2920.17,UPI,Same Day,4,No
+1418,2025-02-21,C1069,48,Male,Mumbai,West,Office Supplies,Notebook,5,15,537.93,57.06,Net Banking,Express,5,No
+1419,2025-02-22,C1294,23,Male,Hyderabad,South,Furniture,Chair,1,10,6648.73,961.95,Net Banking,Express,3,No
+1420,2025-02-23,C1086,40,Female,Hyderabad,South,Furniture,Sofa,3,20,86610.89,20261.43,Card,Express,1,No
+1421,2025-02-24,C1057,65,Male,Hyderabad,South,Furniture,Bookshelf,3,5,26972.17,6757.95,Card,Same Day,2,No
+1422,2025-02-25,C1107,65,Male,Delhi,North,Furniture,Sofa,1,10,31185.39,2636.71,Card,Same Day,5,No
+1423,2025-02-26,C1269,20,Female,Jaipur,North,Electronics,Monitor,2,0,29259.64,7642.85,Card,Standard,3,No
+1424,2025-02-27,C1184,24,Male,Chennai,South,Electronics,Laptop,4,0,237463.09,50359.88,Cash,Same Day,4,No
+1425,2025-02-28,C1045,29,Male,Kolkata,East,Electronics,Headphones,1,10,2243.1,447.32,Net Banking,Same Day,1,Yes
+1426,2025-03-01,C1009,40,Female,Hyderabad,South,Electronics,Headphones,3,10,6736.41,1541.82,Cash,Same Day,3,No
+1427,2025-03-02,C1015,53,Female,Chennai,South,Electronics,Laptop,3,15,178691.83,43417.06,Card,Standard,3,No
+1428,2025-03-03,C1116,44,Male,Bengaluru,South,Electronics,Phone,4,20,104843.63,21229.75,Card,Express,3,No
+1429,2025-03-04,C1277,61,Male,Pune,West,Office Supplies,Printer,5,5,40242.77,4334.76,Card,Express,5,No
+1430,2025-03-05,C1060,29,Female,Kolkata,East,Electronics,Tablet,5,5,100685.67,19278.09,Card,Same Day,1,No
+1431,2025-03-06,C1140,27,Male,Kolkata,East,Office Supplies,Notebook,3,15,321.03,78.44,UPI,Standard,2,Yes
+1432,2025-03-07,C1013,40,Male,Chennai,South,Electronics,Monitor,5,20,56770.94,7177.92,Net Banking,Standard,5,No
+1433,2025-03-08,C1070,28,Male,Jaipur,North,Office Supplies,Pen Pack,3,5,762.68,135.98,Card,Standard,4,Yes
+1434,2025-03-09,C1224,57,Female,Chennai,South,Office Supplies,Notebook,2,5,239.75,22.35,Cash,Express,2,No
+1435,2025-03-10,C1292,56,Male,Kolkata,East,Electronics,Laptop,5,15,288416.1,45809.17,UPI,Express,4,Yes
+1436,2025-03-11,C1198,51,Male,Hyderabad,South,Electronics,Headphones,5,15,11653.14,1023.73,Card,Express,4,No
+1437,2025-03-12,C1027,62,Male,Chennai,South,Furniture,Desk,4,5,44892.86,9096.5,Net Banking,Same Day,4,No
+1438,2025-03-13,C1230,19,Male,Mumbai,West,Electronics,Tablet,5,20,81581.4,13274.26,Net Banking,Same Day,2,No
+1439,2025-03-14,C1058,63,Female,Mumbai,West,Furniture,Desk,3,5,35693.68,3737.44,Cash,Standard,5,No
+1440,2025-03-15,C1171,54,Male,Bengaluru,South,Office Supplies,Notebook,5,15,463.48,52.92,Card,Standard,2,Yes
+1441,2025-03-16,C1067,30,Male,Kolkata,East,Furniture,Desk,3,15,29307.34,3403.73,Cash,Standard,4,No
+1442,2025-03-17,C1243,47,Female,Jaipur,North,Electronics,Headphones,1,20,2153.08,274.68,Net Banking,Standard,5,No
+1443,2025-03-18,C1106,21,Male,Delhi,North,Furniture,Chair,5,10,32254.53,6177.06,Card,Standard,3,Yes
+1444,2025-03-19,C1025,24,Female,Bengaluru,South,Electronics,Laptop,5,20,249518.96,65892.2,Card,Standard,3,No
+1445,2025-03-20,C1153,38,Female,Bengaluru,South,Office Supplies,Printer,5,10,43994.99,4339.02,Net Banking,Standard,4,No
+1446,2025-03-21,C1168,51,Female,Mumbai,West,Furniture,Desk,4,5,42152.85,10617.53,Card,Same Day,2,No
+1447,2025-03-22,C1147,45,Female,Delhi,North,Electronics,Phone,5,20,131692.54,23274.36,Cash,Same Day,5,No
+1448,2025-03-23,C1254,49,Male,Pune,West,Electronics,Tablet,5,20,87936.59,19859.33,Card,Same Day,3,No
+1449,2025-03-24,C1106,57,Female,Delhi,North,Electronics,Phone,1,15,26139.85,2707.7,Net Banking,Standard,3,No
+1450,2025-03-25,C1153,50,Female,Hyderabad,South,Electronics,Laptop,2,10,111253.37,10409.67,UPI,Standard,3,No
+1451,2025-03-26,C1099,39,Female,Kolkata,East,Office Supplies,Pen Pack,5,20,1092.02,269.08,Net Banking,Express,1,No
+1452,2025-03-27,C1211,65,Male,Jaipur,North,Electronics,Tablet,4,20,75974.67,13105.18,Cash,Same Day,3,No
+1453,2025-03-28,C1181,22,Male,Delhi,North,Furniture,Chair,5,10,33387.07,8600.71,Cash,Standard,3,No
+1454,2025-03-29,C1157,63,Female,Bengaluru,South,Electronics,Monitor,5,15,59764.08,6177.75,UPI,Express,4,No
+1455,2025-03-30,C1268,37,Male,Jaipur,North,Furniture,Chair,3,15,19026.16,2673.67,UPI,Express,1,No
+1456,2025-03-31,C1078,30,Female,Mumbai,West,Office Supplies,Printer,5,0,47691.23,12446.99,Net Banking,Same Day,5,No
+1457,2025-04-01,C1018,47,Female,Pune,West,Electronics,Tablet,1,20,18222.04,1941.44,UPI,Standard,3,Yes
+1458,2025-04-02,C1159,19,Female,Mumbai,West,Furniture,Sofa,4,0,128886.88,30061.06,Card,Express,2,No
+1459,2025-04-03,C1139,27,Male,Chennai,South,Furniture,Desk,5,10,56946.1,12199.27,Cash,Standard,1,No
+1460,2025-04-04,C1145,54,Male,Mumbai,West,Furniture,Chair,5,10,31811.0,4269.37,Card,Standard,3,No
+1461,2025-04-05,C1025,24,Female,Pune,West,Electronics,Headphones,4,0,9260.15,1612.63,UPI,Standard,4,No
+1462,2025-04-06,C1228,57,Female,Bengaluru,South,Office Supplies,Pen Pack,5,20,1025.89,223.67,Cash,Express,2,No
+1463,2025-04-07,C1239,24,Female,Mumbai,West,Office Supplies,Printer,5,5,39269.43,9443.12,Cash,Same Day,4,No
+1464,2025-04-08,C1093,62,Female,Hyderabad,South,Furniture,Chair,2,20,10658.04,1627.37,Cash,Express,4,Yes
+1465,2025-04-09,C1144,40,Male,Mumbai,West,Office Supplies,Printer,1,10,8065.42,2009.52,UPI,Express,1,No
+1466,2025-04-10,C1124,53,Male,Mumbai,West,Furniture,Desk,5,15,49988.33,8132.52,Net Banking,Express,1,No
+1467,2025-04-11,C1175,52,Male,Hyderabad,South,Office Supplies,Pen Pack,5,15,1122.92,187.61,Card,Same Day,1,No
+1468,2025-04-12,C1227,29,Female,Jaipur,North,Electronics,Phone,5,20,119109.8,22752.06,Net Banking,Standard,5,No
+1469,2025-04-13,C1297,58,Male,Kolkata,East,Furniture,Sofa,4,0,128534.92,31286.26,Card,Same Day,2,No
+1470,2025-04-14,C1162,37,Female,Chennai,South,Office Supplies,Notebook,5,20,474.93,57.53,Net Banking,Same Day,3,No
+1471,2025-04-15,C1031,41,Male,Delhi,North,Electronics,Monitor,5,15,68182.37,17079.75,UPI,Same Day,5,No
+1472,2025-04-16,C1162,63,Female,Mumbai,West,Furniture,Desk,1,5,11244.31,2226.74,Net Banking,Express,4,No
+1473,2025-04-17,C1184,44,Male,Hyderabad,South,Furniture,Bookshelf,2,15,14195.55,2712.55,Cash,Same Day,2,No
+1474,2025-04-18,C1223,26,Male,Delhi,North,Electronics,Phone,1,5,29761.63,5277.94,Card,Same Day,4,No
+1475,2025-04-19,C1230,42,Female,Kolkata,East,Electronics,Monitor,2,15,25548.02,4864.6,Card,Standard,4,No
+1476,2025-04-20,C1279,54,Female,Delhi,North,Electronics,Monitor,4,5,59418.28,7953.14,UPI,Standard,5,No
+1477,2025-04-21,C1269,35,Female,Pune,West,Electronics,Phone,5,15,139274.31,13372.09,UPI,Same Day,5,No
+1478,2025-04-22,C1027,39,Male,Hyderabad,South,Office Supplies,Printer,1,20,7629.26,1087.17,Net Banking,Express,5,No
+1479,2025-04-23,C1155,64,Female,Pune,West,Office Supplies,Notebook,3,10,310.34,27.02,UPI,Same Day,4,No
+1480,2025-04-24,C1146,49,Male,Bengaluru,South,Electronics,Monitor,1,10,14334.02,2936.52,Card,Same Day,1,No
+1481,2025-04-25,C1057,56,Male,Chennai,South,Electronics,Tablet,5,10,94549.3,12422.94,Card,Same Day,4,No
+1482,2025-04-26,C1016,39,Male,Bengaluru,South,Furniture,Desk,2,15,19097.7,3542.2,Card,Same Day,2,No
+1483,2025-04-27,C1295,64,Female,Kolkata,East,Office Supplies,Notebook,2,15,213.22,24.19,UPI,Same Day,3,No
+1484,2025-04-28,C1272,32,Female,Delhi,North,Electronics,Tablet,4,15,74444.43,13046.63,Net Banking,Express,3,No
+1485,2025-04-29,C1271,61,Male,Kolkata,East,Electronics,Laptop,3,15,161838.44,23165.19,UPI,Same Day,3,No
+1486,2025-04-30,C1299,43,Female,Chennai,South,Furniture,Sofa,3,10,100213.78,13134.9,Card,Same Day,5,No
+1487,2025-05-01,C1034,18,Female,Pune,West,Furniture,Bookshelf,2,10,16354.26,3508.98,UPI,Same Day,1,No
+1488,2025-05-02,C1047,21,Male,Pune,West,Furniture,Chair,3,10,17739.84,1503.28,UPI,Same Day,1,No
+1489,2025-05-03,C1129,36,Female,Bengaluru,South,Office Supplies,Notebook,5,5,615.14,134.8,UPI,Same Day,4,No
+1490,2025-05-04,C1031,42,Female,Kolkata,East,Office Supplies,Pen Pack,3,10,629.37,59.66,Cash,Standard,3,No
+1491,2025-05-05,C1201,29,Female,Bengaluru,South,Office Supplies,Printer,1,15,8383.52,1007.14,UPI,Standard,5,No
+1492,2025-05-06,C1037,22,Female,Hyderabad,South,Electronics,Monitor,1,15,13299.27,1338.67,Net Banking,Standard,4,No
+1493,2025-05-07,C1200,54,Male,Delhi,North,Electronics,Laptop,4,10,217695.23,31776.14,Net Banking,Express,4,No
+1494,2025-05-08,C1246,25,Female,Mumbai,West,Electronics,Headphones,2,0,4884.42,1064.08,Cash,Same Day,3,No
+1495,2025-05-09,C1041,47,Female,Delhi,North,Furniture,Bookshelf,1,10,8156.09,2219.97,Card,Standard,5,Yes
+1496,2025-05-10,C1183,49,Male,Kolkata,East,Furniture,Bookshelf,2,10,16834.66,4365.09,Net Banking,Same Day,2,No
+1497,2025-05-11,C1276,59,Female,Delhi,North,Furniture,Chair,1,20,5307.1,837.21,Net Banking,Same Day,4,Yes
+1498,2025-05-12,C1060,31,Female,Delhi,North,Furniture,Sofa,1,10,33313.0,2950.3,Card,Same Day,5,No
+1499,2025-05-13,C1023,33,Male,Mumbai,West,Electronics,Laptop,2,15,113899.68,19846.33,UPI,Standard,1,No
+1500,2025-05-14,C1054,25,Female,Mumbai,West,Office Supplies,Printer,5,5,45617.26,4232.9,Card,Standard,2,No
